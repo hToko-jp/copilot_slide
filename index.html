@@ -1,0 +1,167 @@
+<!doctype html>
+<html lang="ja">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>ChatGPT vs Gemini vs Copilot — 比較スライド（4枚）</title>
+  <style>
+    :root{
+      --bg:#0f1724; --card:#0b1220; --accent:#6ee7b7; --muted:#9aa4b2; --white:#e6eef6;
+      --w:900px; --h:600px;
+    }
+    html,body{height:100%;margin:0;font-family:Inter,system-ui,Helvetica,Arial,sans-serif;background:linear-gradient(180deg,#071028 0%,#07182a 100%);color:var(--white);display:flex;align-items:center;justify-content:center}
+    .deck{width:var(--w);height:var(--h);position:relative;box-shadow:0 20px 50px rgba(3,7,18,.6);border-radius:14px;overflow:hidden;background:radial-gradient(600px 300px at 10% 20%, rgba(110,231,183,.04), transparent)}
+    .slide{position:absolute;inset:0;padding:40px 56px;display:none;flex-direction:column;gap:18px}
+    .slide.active{display:flex}
+    h3{margin:0;font-size:20px;letter-spacing:.2px}
+    .title{font-size:28px;font-weight:700;color:var(--accent);display:flex;align-items:center;gap:12px}
+    .subtitle{color:var(--muted);font-size:13px}
+    .grid{display:grid;grid-template-columns:1fr 1fr;gap:14px;margin-top:6px}
+    .card{background:linear-gradient(180deg, rgba(255,255,255,.02), rgba(255,255,255,.01));padding:14px;border-radius:10px;border:1px solid rgba(255,255,255,.03)}
+    .card h4{margin:0;font-size:15px;color:var(--accent)}
+    .card p{margin:8px 0 0;color:var(--white);font-size:13px;line-height:1.45}
+    .notes{font-size:12px;color:var(--muted);margin-top:auto}
+    .controls{position:absolute;left:0;right:0;bottom:18px;display:flex;justify-content:center;gap:12px}
+    button{background:transparent;border:1px solid rgba(255,255,255,.06);color:var(--white);padding:8px 12px;border-radius:8px;cursor:pointer;font-size:13px}
+    .dots{display:flex;gap:8px;align-items:center}
+    .dot{width:10px;height:10px;border-radius:50%;background:rgba(255,255,255,.08)}
+    .dot.active{background:var(--accent)}
+    /* small responsive */
+    @media (max-width:980px){:root{--w:92vw;--h:60vh} .grid{grid-template-columns:1fr}}
+  </style>
+</head>
+<body>
+  <div class="deck" role="region" aria-label="AI 比較スライド">
+    <!-- Slide 1: 概要 -->
+    <section class="slide active" id="s1">
+      <div class="title">ChatGPT vs Gemini vs Copilot</div>
+      <div class="subtitle">用途別に選べる代表的な生成AIの違いを4枚で簡潔に説明します</div>
+
+      <div class="grid">
+        <div class="card">
+          <h4>ChatGPT（OpenAI）</h4>
+          <p>汎用的な対話・文章生成に強く、クリエイティブ制作や相談、長文生成に向く「個人育成型」の特性を持つツールです.</p>
+        </div>
+        <div class="card">
+          <h4>Gemini（Google）</h4>
+          <p>最新情報や検索データとの親和性が高く、正確さ・情報整理・リサーチに強い「情報収集特化型」の特徴があります.</p>
+        </div>
+        <div class="card">
+          <h4>Copilot（Microsoft）</h4>
+          <p>Microsoft 365や業務ワークフローに深く統合され、生産性向上と業務自動化に特化した「業務特化型」アシスタントです.</p>
+        </div>
+        <div class="card">
+          <h4>使い分けの要点</h4>
+          <p>創作や会話中心→ChatGPT、最新情報や検索重視→Gemini、日常業務の自動化→Copilotが基本的な選び方です.</p>
+        </div>
+      </div>
+
+      <div class="notes">スライド: 1 / 4</div>
+    </section>
+
+    <!-- Slide 2: 技術・強み -->
+    <section class="slide" id="s2">
+      <div class="title">技術的特徴と強み</div>
+      <div class="subtitle">それぞれが得意とする領域を技術面からまとめます</div>
+
+      <div class="grid">
+        <div class="card">
+          <h4>ChatGPT の強み</h4>
+          <p>自由度の高い文章生成、対話の自然さ、創造的な応答や長文処理が得意で幅広い用途に適用しやすい点が特徴です.</p>
+        </div>
+        <div class="card">
+          <h4>Gemini の強み</h4>
+          <p>検索データや最新情報と連携しやすく、正確な情報要約・リサーチ・レポート作成に強みを発揮します.</p>
+        </div>
+        <div class="card">
+          <h4>Copilot の強み</h4>
+          <p>Office製品や社内データと直結して業務フローを自動化する機能が中心で、実務での生産性向上に特化しています.</p>
+        </div>
+      </div>
+
+      <div class="notes">スライド: 2 / 4</div>
+    </section>
+
+    <!-- Slide 3: 活用シーン -->
+    <section class="slide" id="s3">
+      <div class="title">具体的な活用シーン</div>
+      <div class="subtitle">どんな仕事や用途で威力を発揮するかを実例で示します</div>
+
+      <div class="grid">
+        <div class="card">
+          <h4>ChatGPT に向く場面</h4>
+          <p>小説やブログ作成、アイデア出し、顧客対応のテンプレ整備などクリエイティブ寄りや対話ベースの作業に適しています.</p>
+        </div>
+        <div class="card">
+          <h4>Gemini に向く場面</h4>
+          <p>最新ニュースの要約、資料作成のファクト集め、リサーチやレポート作成など情報精度と更新性が重要な場面に向きます.</p>
+        </div>
+        <div class="card">
+          <h4>Copilot に向く場面</h4>
+          <p>Word/Excel/Teamsと連携した文書自動作成、会議記録の要約、社内ワークフロー自動化など日々の業務効率化に最適です.</p>
+        </div>
+      </div>
+
+      <div class="notes">スライド: 3 / 4</div>
+    </section>
+
+    <!-- Slide 4: 選び方と注意点 -->
+    <section class="slide" id="s4">
+      <div class="title">選び方のポイントと注意点</div>
+      <div class="subtitle">導入前に押さえておくべき判断基準と落とし穴</div>
+
+      <div class="grid">
+        <div class="card">
+          <h4>選定の基準</h4>
+          <p>目的（創作/リサーチ/業務自動化）、データ連携の有無、セキュリティ・コンプライアンス要件、コスト感を優先して選びます.</p>
+        </div>
+        <div class="card">
+          <h4>運用上の注意</h4>
+          <p>AIの出力は検証が必要で、特に事実確認が重要な場面では複数モデルや一次情報で裏取りする運用が推奨されます.</p>
+        </div>
+        <div class="card">
+          <h4>組み合わせ活用</h4>
+          <p>単一ツールに固執せず、ChatGPTで創作→Geminiで事実確認→Copilotで業務組み込みのように連携すると効果が最大化します.</p>
+        </div>
+      </div>
+
+      <div class="notes">スライド: 4 / 4</div>
+    </section>
+
+    <div class="controls" aria-hidden="false">
+      <button id="prev">前へ</button>
+      <div class="dots" id="dots" role="tablist" aria-label="スライドナビ">
+        <div class="dot active" data-i="0"></div>
+        <div class="dot" data-i="1"></div>
+        <div class="dot" data-i="2"></div>
+        <div class="dot" data-i="3"></div>
+      </div>
+      <button id="next">次へ</button>
+    </div>
+  </div>
+
+  <script>
+    const slides = Array.from(document.querySelectorAll('.slide'));
+    const dots = Array.from(document.querySelectorAll('.dot'));
+    let idx = 0;
+    function show(i){
+      slides.forEach(s=>s.classList.remove('active'));
+      dots.forEach(d=>d.classList.remove('active'));
+      slides[i].classList.add('active');
+      dots[i].classList.add('active');
+      idx = i;
+    }
+    document.getElementById('prev').addEventListener('click',()=> show((idx+slides.length-1)%slides.length));
+    document.getElementById('next').addEventListener('click',()=> show((idx+1)%slides.length));
+    dots.forEach(d=>d.addEventListener('click',e=> show(Number(e.currentTarget.dataset.i))));
+    // keyboard support
+    window.addEventListener('keydown', e=>{
+      if(e.key==='ArrowRight') show((idx+1)%slides.length);
+      if(e.key==='ArrowLeft') show((idx+slides.length-1)%slides.length);
+    });
+  </script>
+
+  <!-- 参照元（要点の根拠）: 下の番号は各スライド内の説明に対応しています -->
+  <!-- 1: AIワークマスター記事、2: note記事、3: MiraLab記事、4: 比較記事 -->
+</body>
+</html>
